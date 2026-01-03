@@ -2,9 +2,9 @@ import type { ProfileConfig } from "../types/config";
 
 export const profileConfig: ProfileConfig = {
 	// 头像
-	avatar: "/assets/images/avatar.webp",
+	avatar: "/assets/images/avatar.gif",
 	// 名字
-	name: "Firefly",
+	name: "𝓜𝓪𝓼𝓽𝓮𝓻𝓱𝓾",
 	// 个人签名
 	bio: "Hello, I'm Firefly.",
 
